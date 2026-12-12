@@ -2,11 +2,9 @@ using System;
 
 class Program
 {
-    // Верните true, если n чётное, и false, если нечётное
     static bool IsEven(int n)
     {
-        // TODO: напишите решение здесь
-        return false;
+        return n % 2 == 0;
     }
 
     static void Main()
